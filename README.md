@@ -50,7 +50,9 @@ assignment1-student-management/
 
 1. Open the project in IntelliJ IDEA with JDK 27 configured.
 2. Ensure Student.java, Course.java, and Main.java are located inside src/.
-3. Run Main.java (main(String[] args)).
+3. Run
+javac *.java 
+java Main 
 
 ---
 
